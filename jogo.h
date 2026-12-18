@@ -1,22 +1,15 @@
-// Assinatura da estrutura no
-typedef struct no No;
+#ifndef JOGO_H
+#define JOGO_H
 
-// Assinatura da estrutura Pilha
 typedef struct p Pilha;
 
-// Assinatura da função criar no
-No *criar_No(int valor);
+Pilha *criar_Pilha(void);
+int preencherPilha(Pilha *p, int quantidade);
+int push(Pilha *p, int valor);
+int pop(Pilha *p);
+int consultarTopo(const Pilha *p);
+int pilhaVazia(const Pilha *p);
+void imprimirPilha(const Pilha *p);
+void destruirPilha(Pilha *p);
 
-// Assinatura da função criar pilha
-Pilha *criar_Pilha();
-
-// Assinatura da função push
-Pilha *push(Pilha *P, int valor);
-
-// Assinatura da função pop
-int pop(Pilha *P);
-
-
-
-
-
+#endif
